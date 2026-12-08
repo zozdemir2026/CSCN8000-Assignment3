@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn>=1.2
+scipy
+mlxtend>=0.23.2
+jupyter
+ipykernel
+nbconvert
