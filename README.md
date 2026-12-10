@@ -108,7 +108,14 @@ jupyter nbconvert --to html Zeynep_Ozdemir_Assignment_3.ipynb
 
 ## Conclusion
 
-This assignment demonstrates data cleaning, categorical encoding, classification model evaluation, association rule mining and clustering. The results highlight how different machine learning algorithms can be used to discover patterns and evaluate performance on structured datasets.
+In this assignment, I learned how different supervised and
+unsupervised machine learning algorithms work.
 
-The results reported here are from the saved notebook outputs. This project was developed for academic purposes as part of CSCN8000.
+I understood that the main purpose of data cleaning,
+preprocessing and model comparison is to prepare quality
+data and find the most suitable model for our problem.
 
+I also learned that increasing model complexity does not
+always provide better results. Machine learning helps us
+make predictions, discover patterns and group similar data
+to support decision-making.
